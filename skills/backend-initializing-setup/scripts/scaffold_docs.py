@@ -8,6 +8,8 @@ created only if missing, so re-running this is always safe.
 import argparse
 from pathlib import Path
 
+import utils.transport
+import utils.session
 SPEC_TEMPLATE = """# Project Specification
 
 > Status: DRAFT - awaiting developer confirmation
